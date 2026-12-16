@@ -1,27 +1,24 @@
 # Changelog
 
-<!-- latest_release 3.2.42 -->
-## [3.2.42](https://github.com/chef/chef-foundation/tree/3.2.42) (2026-05-29)
-
-#### Merged Pull Requests
-- [CVE] Updating Rack [#204](https://github.com/chef/chef-foundation/pull/204) ([johnmccrae](https://github.com/johnmccrae))
+<!-- latest_release -->
 <!-- latest_release -->
 
-<!-- release_rollup since=3.2.41 -->
-### Changes since 3.2.41 release
-
-#### Merged Pull Requests
-- [CVE] Updating Rack [#204](https://github.com/chef/chef-foundation/pull/204) ([johnmccrae](https://github.com/johnmccrae)) <!-- 3.2.42 -->
+<!-- release_rollup -->
 <!-- release_rollup -->
 
 <!-- latest_stable_release -->
+## [3.2.46](https://github.com/chef/chef-foundation/tree/3.2.46) (2026-12-16)
+
+#### Merged Pull Requests
+- [CVE] Updating Rack [#204](https://github.com/chef/chef-foundation/pull/204) ([johnmccrae](https://github.com/johnmccrae))
+<!-- latest_stable_release -->
+
 ## [3.2.41](https://github.com/chef/chef-foundation/tree/3.2.41) (2026-01-10)
 
 #### Merged Pull Requests
 - Adding support for openssl 3.2.6 [CVE-2025-9230] [#199](https://github.com/chef/chef-foundation/pull/199) ([johnmccrae](https://github.com/johnmccrae))
 - We need the full index to pull in the correct rest-client bits [#200](https://github.com/chef/chef-foundation/pull/200) ([johnmccrae](https://github.com/johnmccrae))
 - downgrading http-accept [#201](https://github.com/chef/chef-foundation/pull/201) ([sean-sype-simmons](https://github.com/sean-sype-simmons))
-<!-- latest_stable_release -->
 
 ## [3.2.38](https://github.com/chef/chef-foundation/tree/3.2.38) (2025-12-11)
 
