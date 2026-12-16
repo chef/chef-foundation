@@ -3,13 +3,15 @@
 <!-- latest_release -->
 <!-- latest_release -->
 
-<!-- release_rollup since=3.2.41 -->
-### Changes since 3.2.41 release
+<!-- release_rollup since=3.2.46 -->
+### Changes since 3.2.46 release
 <!-- release_rollup -->
 
 <!-- latest_stable_release -->
-## [3.2.41](https://github.com/chef/chef-foundation/tree/3.2.41) (2026-01-10)
+## [3.2.46](https://github.com/chef/chef-foundation/tree/3.2.46) (2026-12-16)
 <!-- latest_stable_release -->
+
+## [3.2.41](https://github.com/chef/chef-foundation/tree/3.2.41) (2026-01-10)
 
 ## [3.2.38](https://github.com/chef/chef-foundation/tree/3.2.38) (2025-12-11)
 
